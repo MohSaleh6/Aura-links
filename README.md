@@ -22,7 +22,7 @@ never opens a broken link. "Save contact" appears once `phone` is set.
 2. Framework preset: **None** · Build command: *(empty)* · Build output directory: **/**
 3. Deploy. Later edits to `config.js` go live on every push.
 
-Live URL: https://aura-links.pages.dev — if Cloudflare gives a different subdomain or you add a custom domain,
+Live URL: https://aura-links-d4b.pages.dev — if Cloudflare gives a different subdomain or you add a custom domain,
 update `og:image` and `og:url` in `index.html` to match.
 
 ## Files

@@ -13,8 +13,8 @@
   <meta property="og:site_name" content="Aura Pharmacy | صيدلية أورا">
   <meta property="og:title" content="Aura Pharmacy | صيدلية أورا">
   <meta property="og:description" content="كل طرق التواصل مع صيدلية أورا بلمسة واحدة · Everything Aura, one tap away">
-  <meta property="og:image" content="https://aura-links.pages.dev/assets/img/og.jpg">
-  <meta property="og:url" content="https://aura-links.pages.dev/">
+  <meta property="og:image" content="https://aura-links-d4b.pages.dev/assets/img/og.jpg">
+  <meta property="og:url" content="https://aura-links-d4b.pages.dev/">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ar_JO">
@@ -29,6 +29,7 @@
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/img/logo.webp" as="image" type="image/webp">
+  <script src="/assets/js/boot.js"></script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script src="/assets/js/config.js" defer></script>
@@ -50,7 +51,14 @@
     <symbol id="i-corner" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="13" height="13" rx="1"/><path d="M14 7.5h50M7.5 14v50M20 20h44M20 20v44"/></g></symbol>
   </svg>
 
-  <div class="bg" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+
+  <!-- Scroll rail: a small Aura capsule rides the stand frame as you scroll -->
+  <div class="rail" aria-hidden="true">
+    <span class="rail-track"></span>
+    <span class="rail-fill"></span>
+    <span class="rail-pill"><span class="cap"></span></span>
+  </div>
 
   <div class="page">
     <!-- Stand-style frame -->
@@ -64,6 +72,7 @@
     <main class="wrap">
       <!-- ===== Hero ===== -->
       <header class="hero">
+        <div class="hero-inner" data-parallax>
         <div class="logo-orb reveal d1">
           <span class="aura" aria-hidden="true"></span>
           <span class="ring ring-1" aria-hidden="true"></span>
@@ -72,12 +81,15 @@
           <span class="spark s2" aria-hidden="true"></span>
           <span class="spark s3" aria-hidden="true"></span>
           <span class="spark s4" aria-hidden="true"></span>
-          <div class="logo-disc">
-            <picture>
+          <button type="button" class="logo-disc" data-action="pill" aria-label="صيدلية أورا — Aura Pharmacy">
+            <span class="ripple" aria-hidden="true"></span>
+            <span class="ripple r2" aria-hidden="true"></span>
+            <picture class="pill">
               <source srcset="/assets/img/logo.webp" type="image/webp">
               <img src="/assets/img/logo.png" width="336" height="353" alt="شعار صيدلية أورا — Aura Pharmacy logo" decoding="async" fetchpriority="high">
             </picture>
-          </div>
+          </button>
+          <span class="burst" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
         </div>
 
         <h1 class="brand reveal d2">
@@ -90,19 +102,21 @@
           <span>كل طرق التواصل معنا بلمسة واحدة</span>
           <span class="en" lang="en">Everything Aura, one tap away</span>
         </p>
+        </div>
+        <div class="scroll-cue reveal d4" aria-hidden="true"><span></span></div>
       </header>
 
       <!-- ===== Follow ===== -->
       <section class="sec" aria-labelledby="t-follow">
-        <h2 class="sec-title reveal d4" id="t-follow"><span>تابعنا</span><span class="en" lang="en">Follow us</span></h2>
+        <h2 class="sec-title sr" id="t-follow"><span>تابعنا</span><span class="en" lang="en">Follow us</span></h2>
         <div class="grid">
-          <a class="tile reveal d4" data-link="instagram" target="_blank" rel="noopener" aria-label="تابعنا على إنستغرام — Instagram">
+          <a class="tile sr" data-link="instagram" target="_blank" rel="noopener" aria-label="تابعنا على إنستغرام — Instagram">
             <span class="icon3d ic-ig"><svg><use href="#i-instagram"/></svg></span>
             <span class="tile-title">إنستغرام</span>
             <span class="tile-sub" lang="en">Instagram</span>
             <span class="soon" aria-hidden="true">قريباً · Soon</span>
           </a>
-          <a class="tile reveal d5" data-link="facebook" target="_blank" rel="noopener" aria-label="تابعنا على فيسبوك — Facebook">
+          <a class="tile sr" data-link="facebook" target="_blank" rel="noopener" aria-label="تابعنا على فيسبوك — Facebook">
             <span class="icon3d ic-fb"><svg><use href="#i-facebook"/></svg></span>
             <span class="tile-title">فيسبوك</span>
             <span class="tile-sub" lang="en">Facebook</span>
@@ -113,15 +127,15 @@
 
       <!-- ===== Contact ===== -->
       <section class="sec" aria-labelledby="t-contact">
-        <h2 class="sec-title reveal d5" id="t-contact"><span>تواصل معنا</span><span class="en" lang="en">Contact us</span></h2>
+        <h2 class="sec-title sr" id="t-contact"><span>تواصل معنا</span><span class="en" lang="en">Contact us</span></h2>
         <div class="grid">
-          <a class="tile reveal d6" data-link="whatsapp" target="_blank" rel="noopener" aria-label="راسلنا على واتساب — WhatsApp">
+          <a class="tile sr" data-link="whatsapp" target="_blank" rel="noopener" aria-label="راسلنا على واتساب — WhatsApp">
             <span class="icon3d ic-wa"><svg><use href="#i-whatsapp"/></svg></span>
             <span class="tile-title">واتساب</span>
             <span class="tile-sub" lang="en">WhatsApp</span>
             <span class="soon" aria-hidden="true">قريباً · Soon</span>
           </a>
-          <a class="tile reveal d7" data-link="call" aria-label="اتصل بنا — Call us">
+          <a class="tile sr" data-link="call" aria-label="اتصل بنا — Call us">
             <span class="icon3d ic-call"><svg><use href="#i-phone"/></svg></span>
             <span class="tile-title">اتصل بنا</span>
             <span class="tile-sub num" dir="ltr" data-fill="phone">Call us</span>
@@ -132,8 +146,8 @@
 
       <!-- ===== CliQ ===== -->
       <section class="sec" aria-labelledby="t-cliq">
-        <h2 class="sec-title reveal d7" id="t-cliq"><span>الدفع عبر كليك</span><span class="en" lang="en">Pay with CliQ</span></h2>
-        <button type="button" class="cliq reveal d8" data-action="copy-cliq" aria-describedby="cliq-hint">
+        <h2 class="sec-title sr" id="t-cliq"><span>الدفع عبر كليك</span><span class="en" lang="en">Pay with CliQ</span></h2>
+        <button type="button" class="cliq sr" data-action="copy-cliq" aria-describedby="cliq-hint">
           <span class="icon3d ic-cliq"><span class="cliq-word" lang="en">CliQ</span></span>
           <span class="cliq-body">
             <span class="cliq-label">رقم كليك <span class="en" lang="en">CliQ number</span></span>
@@ -143,17 +157,17 @@
           <span class="copy-pill" aria-hidden="true">
             <svg class="i-copy"><use href="#i-copy"/></svg>
             <svg class="i-done"><use href="#i-check"/></svg>
-            <span class="copy-txt sr">نسخ</span>
+            <span class="copy-txt vh">نسخ</span>
           </span>
           <span class="soon" aria-hidden="true">قريباً · Soon</span>
         </button>
-        <p class="hint reveal d8" id="cliq-hint">اضغط لنسخ الرقم، ثم الصقه في تطبيق البنك أو المحفظة <span class="en" lang="en">Tap to copy, then paste it in your bank app</span></p>
+        <p class="hint sr" id="cliq-hint">اضغط لنسخ الرقم، ثم الصقه في تطبيق البنك أو المحفظة <span class="en" lang="en">Tap to copy, then paste it in your bank app</span></p>
       </section>
 
       <!-- ===== Location ===== -->
       <section class="sec" aria-labelledby="t-map">
-        <h2 class="sec-title reveal d8" id="t-map"><span>موقعنا</span><span class="en" lang="en">Find us</span></h2>
-        <div class="map-card reveal d9">
+        <h2 class="sec-title sr" id="t-map"><span>موقعنا</span><span class="en" lang="en">Find us</span></h2>
+        <div class="map-card sr">
           <div class="map-frame">
             <iframe data-map title="موقع صيدلية أورا على الخريطة — Aura Pharmacy location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           </div>
@@ -175,7 +189,7 @@
       </section>
 
       <!-- ===== Save contact ===== -->
-      <section class="sec save-sec reveal d9">
+      <section class="sec save-sec sr">
         <button type="button" class="btn-save" data-action="save-contact">
           <svg><use href="#i-user-plus"/></svg>
           <span>احفظ رقمنا في جهات الاتصال</span>
@@ -184,7 +198,7 @@
       </section>
 
       <!-- ===== Footer ===== -->
-      <footer class="foot reveal d10">
+      <footer class="foot sr">
         <img class="foot-mark" src="/assets/img/logo.png" width="336" height="353" alt="" loading="lazy" decoding="async">
         <p>© <span data-year>2026</span> صيدلية أورا. جميع الحقوق محفوظة.</p>
         <p class="en" lang="en" dir="ltr">© <span data-year>2026</span> Aura Pharmacy. All rights reserved.</p>
