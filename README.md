@@ -22,8 +22,8 @@ never opens a broken link. "Save contact" appears once `phone` is set.
 2. Framework preset: **None** · Build command: *(empty)* · Build output directory: **/**
 3. Deploy. Later edits to `config.js` go live on every push.
 
-After you know the final domain, change `og:image` in `index.html` to the full URL
-(e.g. `https://aura-links.pages.dev/assets/img/og.jpg`) for the best WhatsApp preview.
+Live URL: https://aura-links.pages.dev — if Cloudflare gives a different subdomain or you add a custom domain,
+update `og:image` and `og:url` in `index.html` to match.
 
 ## Files
 - `index.html` — the page
