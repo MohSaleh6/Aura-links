@@ -35,8 +35,9 @@
   var hasGeo = isFinite(lat) && isFinite(lng) && !(lat === 0 && lng === 0);
 
   var cliqRaw = clean(C.cliq);
-  var cliqIsNumber = cliqRaw ? /^[\d\s+()-]+$/.test(cliqRaw) : !!phone;
-  var cliqIntl = cliqRaw ? (cliqIsNumber ? toIntl(cliqRaw) : "") : phone;
+  // CliQ is separate from the contact number: empty = "Soon"
+  var cliqIsNumber = /^[\d\s+()-]+$/.test(cliqRaw);
+  var cliqIntl = cliqIsNumber ? toIntl(cliqRaw) : "";
   var cliqCopy = cliqIsNumber ? (cliqIntl ? toLocal(cliqIntl) : "") : cliqRaw.toUpperCase();
   var cliqShow = cliqIsNumber ? (cliqIntl ? pretty(cliqIntl) : "") : cliqRaw.toUpperCase();
 

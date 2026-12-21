@@ -12,7 +12,7 @@ Edit **only** `assets/js/config.js`:
 | `instagram` | `https://www.instagram.com/aura.pharmacy` |
 | `facebook` | `https://www.facebook.com/aura.pharmacy` |
 | `phone` | `0791234567` (used for Call + WhatsApp, any format) |
-| `cliq` | empty = same as `phone`, or a CliQ alias / other number |
+| `cliq` | CliQ number or alias (separate from `phone`; empty = Soon) |
 
 Any empty value shows a "قريباً · Soon" badge and is not clickable, so the stand
 never opens a broken link. "Save contact" appears once `phone` is set.

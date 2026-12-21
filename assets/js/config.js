@@ -9,12 +9,13 @@ window.AURA_CONFIG = {
   instagram: "", // e.g. "https://www.instagram.com/aura.pharmacy"
   facebook: "",  // e.g. "https://www.facebook.com/aura.pharmacy"
 
-  /* Phone number used for Call + WhatsApp.
+  /* Contact number used for Call + WhatsApp (not CliQ).
      Any format works: "0791234567", "+962791234567", "00962 79 123 4567" */
   phone: "00962794466606",
 
-  /* CliQ: leave empty to use the same phone number above,
-     or write a CliQ alias (e.g. "AURAPHARMACY") / another number. */
+  /* CliQ (separate from the contact number above):
+     a CliQ number (e.g. "0791234567") or alias (e.g. "AURAPHARMACY").
+     Leave empty to show "قريباً · Soon". */
   cliq: "",
   cliqName: "Aura Pharmacy", // name shown under the CliQ number
 
