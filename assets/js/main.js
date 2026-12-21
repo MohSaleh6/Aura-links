@@ -196,6 +196,8 @@
   }
 
   var root = document.documentElement;
+  // iOS Safari only applies :active (press effect) when a touch listener exists
+  document.addEventListener("touchstart", function () {}, { passive: true });
   var reduce = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
 
   /* ---------- Interactive pill (logo) ---------- */
