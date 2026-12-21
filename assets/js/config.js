@@ -11,7 +11,7 @@ window.AURA_CONFIG = {
 
   /* Phone number used for Call + WhatsApp.
      Any format works: "0791234567", "+962791234567", "00962 79 123 4567" */
-  phone: "",
+  phone: "00962794466606",
 
   /* CliQ: leave empty to use the same phone number above,
      or write a CliQ alias (e.g. "AURAPHARMACY") / another number. */
